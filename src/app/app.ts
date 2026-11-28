@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
-import { Button } from './components/primary-button/primary-button';
+import { PrimaryButton } from './components/primary-button/primary-button';
 
 @Component({
-  imports: [RouterOutlet, Navbar, Button],
+  imports: [RouterOutlet, Navbar, PrimaryButton],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
