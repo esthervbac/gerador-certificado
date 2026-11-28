@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
-import { Button } from './components/button/primary-button';
+import { Button } from './components/primary-button/primary-button';
 
 @Component({
   imports: [RouterOutlet, Navbar, Button],
