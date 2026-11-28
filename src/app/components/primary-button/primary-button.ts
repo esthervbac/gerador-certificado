@@ -6,4 +6,4 @@ import { Component } from '@angular/core';
   styleUrl: './primary-button.css',
   templateUrl: './primary-button.html',
 })
-export class Button {}
+export class PrimaryButton {}
