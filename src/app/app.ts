@@ -3,9 +3,10 @@ import { RouterOutlet } from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
 import { PrimaryButton } from './components/primary-button/primary-button';
 import { SecondaryButton } from './components/secondary-button/secondary-button';
+import { ItemCertificado } from './components/item-certificado/item-certificado';
 
 @Component({
-  imports: [RouterOutlet, Navbar, PrimaryButton, SecondaryButton],
+  imports: [RouterOutlet, Navbar, PrimaryButton, SecondaryButton, ItemCertificado],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
