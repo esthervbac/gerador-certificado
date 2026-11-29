@@ -6,6 +6,7 @@ import { Certificados } from './pages/certificados/certificados';
 import { PrimaryButton } from './components/primary-button/primary-button';
 import { ItemCertificado } from './components/item-certificado/item-certificado';
 import { CertificadoForm } from './pages/certificado-form/certificado-form';
+import { Certificado } from './pages/certificado/certificado';
 
 @Component({
   imports: [
@@ -16,7 +17,7 @@ import { CertificadoForm } from './pages/certificado-form/certificado-form';
     BaseUi,
     Certificados,
     CertificadoForm,
-    CertificadoForm,
+    Certificado,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
