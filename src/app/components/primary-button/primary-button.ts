@@ -1,9 +1,13 @@
-import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Component, Input } from '@angular/core';
 
 @Component({
-  imports: [],
+  imports: [CommonModule],
   selector: 'app-primary-button',
   styleUrl: './primary-button.css',
   templateUrl: './primary-button.html',
 })
-export class PrimaryButton {}
+export class PrimaryButton {
+  @Input() textoBotao: string = '';
+  @Input() disabled: boolean | null = false;
+}
