@@ -1,59 +1,75 @@
-# GeradorCertificado
+# 🎓 Gerador de Certificados
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Aplicação web desenvolvida em **Angular 22** para criação, visualização e exportação de certificados personalizados. O sistema permite cadastrar o nome do participante, adicionar múltiplas atividades realizadas, gerar um identificador único para cada certificado e baixá-lo como imagem diretamente pelo navegador.
 
-## Development server
+![Preview do Projeto](./preview.png)
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
+## 🚀 Funcionalidades
+
+- **Cadastro de Certificados:** Formulário dinâmico para inserção do nome do participante e lista de atividades concluídas, com validação de campos.
+- **Identificação Única:** Geração automática de IDs exclusivos (`UUID`) para cada certificado emitido.
+- **Visualização Dinâmica:** Roteamento dedicado para exibição detalhada do certificado gerado.
+- **Exportação como Imagem:** Conversão do certificado renderizado em HTML para imagem PNG/JPEG utilizando `html2canvas`.
+- **Interface Responsiva:** Layout estruturado com **Bootstrap 5** e estilos customizados.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **[Angular](https://angular.dev/) (`^22.3.0`)** — Framework principal da aplicação (Standalone Components, Router e Forms)
+- **[TypeScript](https://www.typescriptlang.org/) (`~6.0.2`)** — Tipagem estática e estruturação do código
+- **[Bootstrap](https://getbootstrap.com/) (`^5.3.9`)** — Estilização e sistema de grid responsivo
+- **[html2canvas](https://html2canvas.hertzen.com/) (`^1.4.1`)** — Captura e download do certificado como imagem
+- **[UUID](https://github.com/uuidjs/uuid) (`^14.0.3`)** — Geração de identificadores únicos
+- **[RxJS](https://rxjs.dev/) (`~7.8.0`)** — Programação reativa
+- **[Vitest](https://vitest.dev/) (`^5.0.0`) & [JSDOM](https://github.com/jsdom/jsdom) (`^31.0.0`)** — Ambiente e executor de testes unitários
+- **[Prettier](https://prettier.io/) (`^3.8.1`)** — Padronização e formatação de código
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+gerador-certificado/
+├── public/                 # Arquivos estáticos públicos
+├── src/
+│   ├── app/
+│   │   ├── components/     # Componentes reutilizáveis (botões, navbar, etc.)
+│   │   ├── interfaces/     # Interfaces e modelos TypeScript (Certificado)
+│   │   ├── pages/          # Páginas da aplicação (Formulário, Listagem, Certificado)
+│   │   ├── services/       # Serviços de gerenciamento de estado e dados
+│   │   ├── app.config.ts   # Configurações globais e providers (Router)
+│   │   ├── app.routes.ts   # Definição das rotas da aplicação
+│   │   └── app.ts          # Componente raiz
+│   ├── index.html          # Arquivo HTML principal
+│   ├── main.ts             # Ponto de entrada da aplicação
+│   └── styles.css          # Estilos globais
+├── angular.json            # Configurações do Angular CLI
+├── package.json            # Dependências e scripts do projeto
+└── preview.png             # Imagem de pré-visualização para o README
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## ⚙️ Como Executar Localmente
 
-## Code scaffolding
+Pré-requisitos
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Node.js instalado (recomendado versão LTS)
+- npm (10.9.8 ou superior)
 
-```bash
-ng generate component component-name
-```
+Passo a passo
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1. Clone o repositório:
+   `git clone [https://github.com/esthervbac/gerador-certificado.git](https://github.com/esthervbac/gerador-certificado.git)`
 
-```bash
-ng generate --help
-```
+2. Acesse a pasta do projeto:
+   `cd gerador-certificado `
 
-## Building
+3. Instale as dependências:
+   `npm install`
 
-To build the project run:
+4. Inicie o servidor de desenvolvimento:
+   `npm start`
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+5. Acesse `http://localhost:4200/` no seu navegador.
