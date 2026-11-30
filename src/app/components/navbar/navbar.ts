@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { CommonModule } from '@angular/common';
 
@@ -8,11 +8,4 @@ import { CommonModule } from '@angular/common';
   styleUrl: './navbar.css',
   templateUrl: './navbar.html',
 })
-export class Navbar implements OnInit {
-  ngOnInit(): void {
-    this.mensagem();
-  }
-  mensagem() {
-    console.log('Meu component navbar inicializou! (dentro de uma função)');
-  }
-}
+export class Navbar {}

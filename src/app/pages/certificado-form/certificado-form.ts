@@ -1,4 +1,5 @@
 import { Component, ViewChild } from '@angular/core';
+import { Router } from '@angular/router';
 import { SecondaryButton } from '../../components/secondary-button/secondary-button';
 import { PrimaryButton } from '../../components/primary-button/primary-button';
 import { FormsModule, NgForm, NgModel } from '@angular/forms';
@@ -14,7 +15,10 @@ import { v4 as uuidv4 } from 'uuid';
   templateUrl: './certificado-form.html',
 })
 export class CertificadoForm {
-  constructor(private certificadoService: CertificadoService) {}
+  constructor(
+    private certificadoService: CertificadoService,
+    private route: Router,
+  ) {}
   @ViewChild('form') form!: NgForm;
 
   certificado: Certificado = {
@@ -53,8 +57,7 @@ export class CertificadoForm {
     this.certificado.id = uuidv4();
     this.certificadoService.adicionarCertificado(this.certificado);
 
-    this.certificado = this.estadoInicialCertificado();
-    this.form.resetForm();
+    this.route.navigate(['certificados', this.certificado.id]);
   }
 
   dataAtual() {
@@ -65,14 +68,5 @@ export class CertificadoForm {
 
     const dataFormatada = `${dia}/${mes}/${ano}`;
     return dataFormatada;
-  }
-
-  estadoInicialCertificado(): Certificado {
-    return {
-      id: '',
-      atividades: [],
-      nome: '',
-      dataEmissao: '',
-    };
   }
 }
