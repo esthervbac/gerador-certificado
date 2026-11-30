@@ -1,6 +1,7 @@
 # 🎓 Gerador de Certificados
 
 Aplicação web desenvolvida em **Angular 22** para criação, visualização e exportação de certificados personalizados. O sistema permite cadastrar o nome do participante, adicionar múltiplas atividades realizadas, gerar um identificador único para cada certificado e baixá-lo como imagem diretamente pelo navegador.
+Realizado durante o curso de introdução ao Angular no RocketSeat.
 
 ![Preview do Projeto](./preview.png)
 
