@@ -6,6 +6,12 @@ Aplicação web desenvolvida em **Angular 22** para criação, visualização e 
 
 ---
 
+## Acessar site
+
+Acesse pelo link: https://gerador-certificado-olive.vercel.app/
+
+---
+
 ## 🚀 Funcionalidades
 
 - **Cadastro de Certificados:** Formulário dinâmico para inserção do nome do participante e lista de atividades concluídas, com validação de campos.
@@ -51,6 +57,8 @@ gerador-certificado/
 └── preview.png             # Imagem de pré-visualização para o README
 ```
 
+---
+
 ## ⚙️ Como Executar Localmente
 
 Pré-requisitos
@@ -61,7 +69,7 @@ Pré-requisitos
 Passo a passo
 
 1. Clone o repositório:
-   `git clone [https://github.com/esthervbac/gerador-certificado.git](https://github.com/esthervbac/gerador-certificado.git)`
+   `git clone https://github.com/esthervbac/gerador-certificado.git`
 
 2. Acesse a pasta do projeto:
    `cd gerador-certificado `
